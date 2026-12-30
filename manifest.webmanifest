@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "今天吃什么",
+  "short_name": "今天吃什么",
+  "description": "每日食笺：随机点菜、搭配荤素汤、收藏家常菜",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f8f5ed",
+  "background_color": "#f8f5ed",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
